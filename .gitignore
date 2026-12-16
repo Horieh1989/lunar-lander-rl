@@ -1,0 +1,26 @@
+# The teacher's assignment text: keep it here, but do not publish it
+Assignment_Deep-Learning_AI25.pdf
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Trained models: large files. The assignment says to upload the model to
+# itslearning, and to use GitHub only as a fallback. To send one model to
+# GitHub anyway, remove the line for its file type below.
+*.pt
+*.pth
+
+# Recorded videos of the game
+videos/
+*.mp4
+
+# Editor and system files
+.vscode/
+Thumbs.db
+.DS_Store
